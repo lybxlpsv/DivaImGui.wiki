@@ -6,7 +6,7 @@ If you are on AMD and sprites still doesn't work, try setting `disableGpuDetect 
 
 If nothing is still rendering then you can try setting `disableSprShaders = 1`.
 
-You might need to wait the init process until you have something shown on the screen.
+Keep in mind that you might need to wait the init process until you have something shown on the screen.
 
 If you are using **Intel HD Graphics** or have `intel = 1` or `disableSprShaders = 1` set then you must follow the BC5Begone process.
 
