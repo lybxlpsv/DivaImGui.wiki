@@ -1,4 +1,4 @@
-DivaImGui should detect your GPU and apply the patches if needed.
+DivaImGui should detect your GPU and apply the patches if needed, this feature is currently only available on the latest dev build which you can download here https://ci.appveyor.com/project/lybxlpsv/divaimgui/build/artifacts
 
 If it doesn't work then there are couple of things you can try.
 
