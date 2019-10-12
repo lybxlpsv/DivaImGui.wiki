@@ -1,0 +1,19 @@
+DivaImGui should detect your GPU and apply the patches if needed.
+
+If it doesn't work then there are couple of things you can try.
+
+If you are on AMD and sprites still doesn't work, try setting `disableGpuDetect = 1` and `intel = 1`.
+
+If nothing is still rendering then you can try setting `disableSprShaders = 1`.
+
+You might need to wait the init process until you have something shown on the screen.
+
+If you are using **Intel HD Graphics** or have `intel = 1` or `disableSprShaders = 1` set then you must follow the BC5Begone process.
+
+Download bc5begone here : https://ci.appveyor.com/project/lybxlpsv/ft-module-parser/build/artifacts
+
+To use bc5begone, copy the bc5begone.exe into the game base folder and run it, it will create mdata\m999 mdata
+If you are on old Project Diva Arcade, copy the `mdata\mtxl\rom\2d` farc to `rom\2d`
+If you are using intel/amd gpu and experiencing fps drops, disable dof on graphics.ini
+
+If you don't want to use ImGui, you can disable it in graphics.ini by setting `disableGui = 1`.
