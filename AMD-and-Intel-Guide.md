@@ -8,7 +8,7 @@ If nothing is still rendering then you can try setting `disableSprShaders = 1`.
 
 Keep in mind that you might need to wait the init process until you have something shown on the screen.
 
-If you are using **Intel HD Graphics** or have `intel = 1` or `disableSprShaders = 1` set then you must follow the BC5Begone process.
+If you are using **Intel HD Graphics**, have `intel = 1` or `disableSprShaders = 1` set, or using Mesa on Linux then you must follow the BC5Begone process.
 
 Download bc5begone here : https://ci.appveyor.com/project/lybxlpsv/ft-module-parser/build/artifacts
 
