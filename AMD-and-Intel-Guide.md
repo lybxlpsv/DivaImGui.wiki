@@ -21,3 +21,5 @@ If you are on old Project Diva Arcade, copy the `mdata\m999\rom\2d` farc to `rom
 If you are using intel/amd gpu and experiencing fps drops, disable dof on graphics.ini
 
 If you don't want to use ImGui, you can disable it in graphics.ini by setting `disableGui = 1`.
+
+To reduce loadtimes, you can delete `shaderpatch.dva`.
