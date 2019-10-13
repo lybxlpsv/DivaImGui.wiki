@@ -1,4 +1,4 @@
-**This guide is only for 7.10 and may not work on older version. If you are using an older version then you are _on your own_ since the required sprite patches are only tested on 7.10**
+**This guide is only for 7.10 and may not work on an older version of the game. If you are using an older version then you are _on your own_ since the required sprite patches are only tested on 7.10**
 
 DivaImGui should detect your GPU and apply the patches if needed, this feature is currently only available on the latest dev build which you can download here https://ci.appveyor.com/project/lybxlpsv/divaimgui/build/artifacts
 
