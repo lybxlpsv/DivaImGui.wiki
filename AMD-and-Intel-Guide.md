@@ -12,7 +12,7 @@ If nothing is still rendering with `disableSprShaders = 1` then there's nothing 
 
 Keep in mind that you might need to wait the init process until you have something shown on the screen.
 
-If you are using **Intel HD Graphics**, have `intel = 1` or `disableSprShaders = 1` set, or using Mesa on Linux then you must follow the BC5Begone process to have correct sprite rendering..
+If you are using **Intel HD Graphics**, have `intel = 1` or `disableSprShaders = 1` set, or using Mesa on Linux, **or if you are having a green-ish sprite issue** then you must follow the BC5Begone process to have correct sprite rendering..
 
 Download bc5begone here : https://ci.appveyor.com/project/lybxlpsv/ft-module-parser/build/artifacts
 
