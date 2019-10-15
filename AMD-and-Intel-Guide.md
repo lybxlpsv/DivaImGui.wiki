@@ -8,9 +8,11 @@ If you are on AMD and sprites still doesn't work, try setting `disableGpuDetect 
 
 If nothing is still rendering then you can try setting `disableSprShaders = 1`, do reset your `graphics.ini` to default state first.
 
+If nothing is still rendering with `disableSprShaders = 1` then there's nothing we can do about it.
+
 Keep in mind that you might need to wait the init process until you have something shown on the screen.
 
-If you are using **Intel HD Graphics**, have `intel = 1` or `disableSprShaders = 1` set, or using Mesa on Linux then you must follow the BC5Begone process.
+If you are using **Intel HD Graphics**, have `intel = 1` or `disableSprShaders = 1` set, or using Mesa on Linux then you must follow the BC5Begone process to have correct sprite rendering..
 
 Download bc5begone here : https://ci.appveyor.com/project/lybxlpsv/ft-module-parser/build/artifacts
 
