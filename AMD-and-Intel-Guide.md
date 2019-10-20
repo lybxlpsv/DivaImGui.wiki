@@ -4,7 +4,7 @@ DivaImGui should detect your GPU and apply the patches if needed, **this feature
 
 If it still doesn't work then there are couple of things you can try on `graphics.ini`.
 
-If you are on AMD and sprites still doesn't work, try setting `disableGpuDetect = 1` and `intel = 1`. For intel you can create a new line below disableGpuDetect.
+If you are on AMD and sprites still doesn't work, try setting `disableGpuDetect = 1` and `intel = 1`. You can create a new line below disableGpuDetect.
 
 If nothing is still rendering then you can try setting `disableSprShaders = 1`, do reset your `graphics.ini` to default state first.
 
