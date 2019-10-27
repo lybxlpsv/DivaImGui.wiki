@@ -2,21 +2,23 @@
 
 **3D does not work. If that is not acceptable for you, you can stop following this guide and find other alternatives.**
 
+If you are using **Intel HD Graphics**, have `intel = 1` or `disableSprShaders = 1` set, or using Mesa on Linux, **or if you are having a yellow/green-ish sprite issue** then you must follow the BC5Begone process to have correct sprite rendering.
+
 DivaImGui should detect your GPU and apply the patches if needed, **this feature is currently only available on the latest dev build** which you can download here https://ci.appveyor.com/project/lybxlpsv/divaimgui/build/artifacts
 
 If it still doesn't work then there are couple of things you can try on `graphics.ini`.
 
-If you are on AMD and sprites still doesn't work, try setting `disableGpuDetect = 1` and `intel = 1`. You can create a new line below disableGpuDetect.
+**Troubleshooting :**
 
-If nothing is still rendering then you can try setting `disableSprShaders = 1`, do reset your `graphics.ini` to default state first.
+1. If you are on AMD and sprites still doesn't work, try setting `disableGpuDetect = 1` and `intel = 1`. You can create a new line below disableGpuDetect.
 
-If nothing is still rendering with `disableSprShaders = 1` then there's nothing we can do about it.
+2 If nothing is still rendering then you can try setting `disableSprShaders = 1`, do reset your `graphics.ini` to default state first.
+
+3. If nothing is still rendering with `disableSprShaders = 1` then there's nothing we can do about it.
 
 **Do keep in mind that disableSprShaders is the last resort since it disable all sprite shaders.**
 
 Keep in mind that you might need to wait the init process until you have something shown on the screen.
-
-If you are using **Intel HD Graphics**, have `intel = 1` or `disableSprShaders = 1` set, or using Mesa on Linux, **or if you are having a yellow/green-ish sprite issue** then you must follow the BC5Begone process to have correct sprite rendering..
 
 Download bc5begone here : https://ci.appveyor.com/project/lybxlpsv/ft-module-parser/build/artifacts
 
