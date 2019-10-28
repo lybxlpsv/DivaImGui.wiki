@@ -12,7 +12,7 @@ If it still doesn't work then there are couple of things you can try on `graphic
 
 1. If you are on AMD and sprites still doesn't work, try setting `disableGpuDetect = 1` and `intel = 1`. You can create a new line below disableGpuDetect.
 
-2 If nothing is still rendering then you can try setting `disableSprShaders = 1`, do reset your `graphics.ini` to default state first.
+2. If nothing is still rendering then you can try setting `disableSprShaders = 1`, do reset your `graphics.ini` to default state first.
 
 3. If nothing is still rendering with `disableSprShaders = 1` then there's nothing we can do about it.
 
