@@ -2,4 +2,4 @@ To reduce input lag or latency, you can set 'dxgi = 1'. It will attempt exclusiv
 
 Be sure to use latest PD Loader and latest DivaImGuiReshade.dva or it will crash!
 
-Official ReShade is not supported !
+Official ReShade is not supported!
