@@ -1,5 +1,7 @@
 **This guide is only for 7.10 and may not work on an older version of the game. If you are using an older version then you are _on your own_ since the required sprite patches are only tested on 7.10**
 
+**ONLY PROPER INSTALLATION IS SUPPORTED. IMPROPER GAME INSTALLATION OR "REPACK/SKINNY" FROM THIRD PARTY REPACKER IS NOT SUPPORTED**
+
 **3D does not work. If that is not acceptable for you, you can stop following this guide and find other alternatives.**
 
 If you are using **Intel HD Graphics**, have `intel = 1` or `disableSprShaders = 1` set, or using Mesa on Linux, **or if you are having a yellow/green-ish sprite issue** then you must follow the BC5Begone process to have correct sprite rendering.
