@@ -2,6 +2,8 @@
 
 **THIS GUIDE IS MEANT FOR PROPER INSTALLATION. IMPROPER GAME INSTALLATION OR "REPACK/SKINNY" FROM THIRD PARTY REPACKER IS NOT SUPPORTED WHICH MEANS YOU ARE ON YOUR OWN!**
 
+**Only tested on Intel HD 4600 and Radeon RX Vega. Older gpu may or may not work.**
+
 **3D does not work. If that is not acceptable for you, you can stop following this guide and find other alternatives.**
 
 If you are using **Intel HD Graphics**, have `intel = 1` or `disableSprShaders = 1` set, or using Mesa on Linux, **or if you are having a yellow/green-ish sprite issue** then you must follow the BC5Begone process to have correct sprite rendering.
