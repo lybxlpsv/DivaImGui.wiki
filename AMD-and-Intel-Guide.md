@@ -1,6 +1,6 @@
 **This guide is only for 7.10 and may not work on an older version of the game. If you are using an older version then you are _on your own_ since the required sprite patches are only tested on 7.10**
 
-**ONLY PROPER INSTALLATION IS SUPPORTED. IMPROPER GAME INSTALLATION OR "REPACK/SKINNY" FROM THIRD PARTY REPACKER IS NOT SUPPORTED!**
+**THIS GUIDE IS MEANT FOR PROPER INSTALLATION. IMPROPER GAME INSTALLATION OR "REPACK/SKINNY" FROM THIRD PARTY REPACKER IS NOT SUPPORTED WHICH MEANS YOU ARE ON YOUR OWN!**
 
 **3D does not work. If that is not acceptable for you, you can stop following this guide and find other alternatives.**
 
