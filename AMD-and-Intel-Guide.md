@@ -1,6 +1,6 @@
 **This guide is only for 7.10 and may not work on an older version of the game. If you are using an older version then you are _on your own_ since the required sprite patches are only tested on 7.10**
 
-**THIS GUIDE IS MEANT FOR PROPER INSTALLATION. IMPROPER GAME INSTALLATION OR "REPACK/SKINNY" FROM THIRD PARTY REPACKER IS NOT SUPPORTED WHICH MEANS YOU ARE ON YOUR OWN!**
+**If you are using improper installation such as skinny repack or mdatas that is outside of M000-M999 range. It currently does not work at the moment.**
 
 **Only tested on Intel HD 4600 and Radeon RX Vega. Older gpu may or may not work.**
 
