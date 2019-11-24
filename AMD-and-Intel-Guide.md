@@ -28,7 +28,7 @@ Download bc5begone here : https://ci.appveyor.com/project/lybxlpsv/ft-module-par
 
 To use bc5begone, copy the bc5begone.exe into the game base folder and run it, it will create mdata\m999 mdata
 
-If you are on old Project Diva Arcade or having issues with mdata, copy the `mdata\m999\rom\2d` farc to `rom\2d`
+If you are on older PDA version or having issues with mdata, copy the `mdata\m999\rom\2d` farc to `rom\2d`
 
 If you are using experiencing fps drops, disable dof on graphics.ini.
 
