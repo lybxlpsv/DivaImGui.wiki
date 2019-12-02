@@ -38,5 +38,3 @@ If you are on older PDA version or having issues with mdata, copy the `mdata\m99
 If you are using experiencing fps drops, disable dof on graphics.ini.
 
 If you don't want to use ImGui, you can disable it in graphics.ini by setting `disableGui = 1`.
-
-To reduce loadtimes, you can delete `shaderpatch.dva` since DivaImGui already implements it.
