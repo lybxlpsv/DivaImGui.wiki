@@ -32,6 +32,9 @@ To use bc5begone, copy the bc5begone.exe into the game base folder and run it, i
 
 If you are on older PDA version or having issues with mdata, copy the `mdata\m999\rom\2d` farc to `rom\2d`
 
+**Misc faq : **
+
+
 If you are using experiencing fps drops, disable dof on graphics.ini.
 
 If you don't want to use ImGui, you can disable it in graphics.ini by setting `disableGui = 1`.
