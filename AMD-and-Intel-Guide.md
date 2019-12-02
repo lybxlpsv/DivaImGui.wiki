@@ -6,7 +6,7 @@
 
 **3D does not work. If that is not acceptable for you, you can stop following this guide and find other alternatives.**
 
-If you are using **Intel HD Graphics**, have `intel = 1` or `disableSprShaders = 1` set, or using Mesa on Linux, **or if you are having a missing/yellow/green-ish sprite issue** then you must follow the BC5Begone process to have correct sprite rendering.
+If you are using **Intel HD Graphics**, have `intel = 1` or `disableSprShaders = 1` set, or using Mesa on Linux, **or if you are having a missing/yellow/green-ish sprite issue** then you must follow the **BC5Begone** process to have correct sprite rendering.
 
 DivaImGui should detect your GPU and apply the patches if needed, **this feature is currently only available on the latest dev build** which you can download here https://ci.appveyor.com/project/lybxlpsv/divaimgui/build/artifacts
 
@@ -23,6 +23,8 @@ If it still doesn't work then there are couple of things you can try on `graphic
 **Do keep in mind that disableSprShaders is the last resort since it disable all sprite shaders.**
 
 Keep in mind that you might need to wait the init process until you have something shown on the screen.
+
+**How to do the 'BC5Begone' Process :**
 
 Download bc5begone here : https://ci.appveyor.com/project/lybxlpsv/ft-module-parser/build/artifacts
 
