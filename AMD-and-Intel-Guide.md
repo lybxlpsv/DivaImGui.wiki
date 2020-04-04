@@ -26,7 +26,7 @@ Keep in mind that you might need to wait the init process until you have somethi
 
 **How to do the 'BC5Begone' Process :**
 
-Download bc5begone here : https://ci.appveyor.com/project/lybxlpsv/ft-module-parser/build/artifacts
+Download bc5begone here : https://www.dropbox.com/s/1tsyx5osn4kp6c1/bc5begone.exe?dl=0
 
 To use bc5begone, copy the bc5begone.exe into the game base folder and run it, it will create mdata\m999 mdata
 
