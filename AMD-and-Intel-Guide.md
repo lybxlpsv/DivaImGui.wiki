@@ -1,6 +1,6 @@
 **AMD has 3D now. for AMD users DO NOT FOLLOW THIS GUIDE.**
 
-If you have AMD and have issues with latest PD Loader and DivaImGui. set `disableGpuDetect = 1`, `amd = 0` and `intel = 0`.
+If you have AMD and have issues with latest PD Loader, AMD Tools and DivaImGui. set `disableGpuDetect = 1`, `amd = 0` and `intel = 0`.
 
 **This guide is only for 7.10 and may not work on an older version of the game. If you are using an older version then you are _on your own_ since the required sprite patches are only tested on 7.10**
 
