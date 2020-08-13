@@ -1,5 +1,7 @@
 **AMD has 3D now. for AMD users DO NOT FOLLOW THIS GUIDE.**
 
+[FOR AMD USERS FOLLOW THIS GUIDE](https://notabug.org/PDModdingCommunity/PD-Loader/wiki/AMD+Compatibility+Pack)
+
 If you have AMD and have issues with latest PD Loader, AMD Tools and DivaImGui. set `disableGpuDetect = 1`, `amd = 0` and `intel = 0` in graphics.ini.
 
 Keep in mind that you are no longer required to use DivaImGui with latest PD Loader for AMD.
