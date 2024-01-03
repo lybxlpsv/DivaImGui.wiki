@@ -1,4 +1,4 @@
-Use DivaGL, works on all platforms, Intel, AMD, Mesa Zink.
+**Use DivaGL, works on all platforms, Intel, AMD, Mesa Zink.**
 [Grab it here](https://github.com/korenkonder/DivaGL/releases)
 
 
