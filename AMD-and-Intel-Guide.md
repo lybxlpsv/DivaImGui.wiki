@@ -10,7 +10,6 @@
 
 
 
-[FOR AMD USERS FOLLOW THIS GUIDE INSTEAD](https://notabug.org/PDModdingCommunity/PD-Loader/wiki/AMD+Compatibility+Pack)
 
 If you have AMD and have issues with latest PD Loader, AMD Tools and DivaImGui. set `disableGpuDetect = 1`, `amd = 0` and `intel = 0` in graphics.ini.
 
