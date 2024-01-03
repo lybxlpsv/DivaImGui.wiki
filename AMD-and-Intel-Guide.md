@@ -1,3 +1,10 @@
+Use DivaGL, works on all platforms, Intel, AMD, Mesa Zink.
+[Grab it here](https://github.com/korenkonder/DivaGL/releases)
+
+
+
+
+
 **AMD has 3D now. for AMD users DO NOT FOLLOW THIS GUIDE.**
 
 [FOR AMD USERS FOLLOW THIS GUIDE INSTEAD](https://notabug.org/PDModdingCommunity/PD-Loader/wiki/AMD+Compatibility+Pack)
